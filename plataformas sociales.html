@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataformas Sociales</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color: #f0f4f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header{
+            background-color: #2c5aa0;
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        main{
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section{
+            background-color: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color: #2c5aa0;
+            margin-bottom: 1.2rem;
+            border-bottom: 2px solid #e0e7ee;
+            padding-bottom: 0.5rem;
+        }
+
+        .definicion p{
+            font-size: 1.1rem;
+            text-align: justify;
+        }
+
+        .caracteristicas ul{
+            list-style-position: inside;
+        }
+
+        .caracteristicas li{
+            margin-bottom: 0.8rem;
+            font-size: 1.05rem;
+        }
+
+        .imagenes-contenedor{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .imagen-item{
+            text-align: center;
+        }
+
+        .imagen-item img{
+            width: 100%;
+            height: 160px;
+            object-fit: contain;
+            background: white;
+            border-radius: 8px;
+            border: 3px solid #e0e7ee;
+            padding: 10px;
+        }
+
+        .imagen-item p{
+            margin-top: 0.5rem;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .ejemplo{
+            margin-bottom: 2rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid #eee;
+        }
+
+        .ejemplo:last-child{
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .ejemplo-contenido{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            margin-top: 1rem;
+        }
+
+        .ejemplo-texto{
+            flex: 1 1 400px;
+        }
+
+        .ejemplo-imagen{
+            flex: 1 1 300px;
+        }
+
+        .ejemplo-imagen img{
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .boton-link{
+            display: inline-block;
+            margin-top: 1rem;
+            background-color: #2c5aa0;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .boton-link:hover{
+            background-color: #1d4378;
+        }
+
+        footer{
+            background-color: #2c5aa0;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Plataformas Sociales</h1>
+    <p>Espacios digitales para conectar, compartir y comunicarse</p>
+</header>
+
+<main>
+
+    <!-- Definición -->
+    <section class="definicion">
+
+        <h2>¿Qué son las plataformas sociales?</h2>
+
+        <p>
+            Las plataformas sociales son servicios o sitios web basados en internet que permiten a las personas crear perfiles, interactuar con otros usuarios, compartir contenido y formar comunidades virtuales.
+        </p>
+
+    </section>
+
+    <!-- Características -->
+    <section class="caracteristicas">
+
+        <h2>Características principales</h2>
+
+        <ul>
+            <li><strong>Interactividad:</strong> Permiten comunicación entre usuarios.</li>
+            <li><strong>Perfil personalizado:</strong> Cada usuario crea su propia cuenta.</li>
+            <li><strong>Compartición de contenido:</strong> Se pueden publicar imágenes, videos y textos.</li>
+            <li><strong>Construcción de redes:</strong> Ayudan a conectar personas.</li>
+            <li><strong>Accesibilidad:</strong> Funcionan desde cualquier dispositivo con internet.</li>
+            <li><strong>Comunidades:</strong> Reúnen personas con intereses similares.</li>
+        </ul>
+
+    </section>
+
+    <!-- Imágenes -->
+    <section class="imagenes">
+
+        <h2>Ejemplos visuales de plataformas</h2>
+
+        <div class="imagenes-contenedor">
+
+            <div class="imagen-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/1/1b/Facebook_icon.svg" alt="Facebook">
+                <p>Facebook</p>
+            </div>
+
+            <div class="imagen-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/a/a5/Instagram_icon.png" alt="Instagram">
+                <p>Instagram</p>
+            </div>
+
+            <div class="imagen-item">
+                <img src="https://play-lh.googleusercontent.com/XyI6Hyz9AFg7E_joVzX2zh6CpWm9B2DG2JuEz5meCFVm4-wTKTnHgqbmg62iFKe4Gzca" alt="X">
+                <p>X (Twitter)</p>
+            </div>
+
+            <div class="imagen-item">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/8/81/LinkedIn_icon.svg" alt="LinkedIn">
+                <p>LinkedIn</p>
+            </div>
+
+            <div class="imagen-item">
+                <img src="https://play-lh.googleusercontent.com/BmUViDVOKNJe0GYJe22hsr7juFndRVbvr1fGmHGXqHfJjNAXjd26bfuGRQpVrpJ6YbA" alt="TikTok">
+                <p>TikTok</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Ejemplos detallados -->
+    <section class="ejemplos-detallados">
+
+        <h2>5 Ejemplos detallados</h2>
+
+        <!-- Facebook -->
+        <div class="ejemplo">
+
+            <h3>1. Facebook</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>Facebook</strong> permite compartir publicaciones, fotos, videos y mensajes con amigos y familiares.
+                    </p>
+
+                    <p>
+                        También ofrece grupos, marketplace y transmisiones en vivo.
+                    </p>
+
+                    <a class="boton-link" href="https://www.facebook.com/" target="_blank">
+                        Ir a Facebook
+                    </a>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://webescuela.com/wp-content/uploads/2018/06/para-que-sirve-facebook.png" alt="Uso de Facebook">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Instagram -->
+        <div class="ejemplo">
+
+            <h3>2. Instagram</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>Instagram</strong> es una plataforma enfocada en compartir fotografías y videos.
+                    </p>
+
+                    <p>
+                        Incluye historias, reels y mensajes privados.
+                    </p>
+
+                    <a class="boton-link" href="https://www.instagram.com/" target="_blank">
+                        Ir a Instagram
+                    </a>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZvh7gVAAsCBiES7lyDaromZ45niTSj6UAIQh_Ac13B3WeXie4-11WiD4&s=10" alt="Uso de Instagram">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- X -->
+        <div class="ejemplo">
+
+            <h3>3. X (Twitter)</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>X</strong>, antes llamada Twitter, permite compartir noticias y mensajes cortos.
+                    </p>
+
+                    <p>
+                        Es utilizada para informar y seguir temas de actualidad.
+                    </p>
+
+                    <a class="boton-link" href="https://x.com/" target="_blank">
+                        Ir a X
+                    </a>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQG1NQI3VvjXnUZX__MvD5rwM7tNSJRz0XJH7yOq9qvkwrDPkwEOYkp3pFW&s=10" alt="Uso de X">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- LinkedIn -->
+        <div class="ejemplo">
+
+            <h3>4. LinkedIn</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>LinkedIn</strong> es una red social profesional enfocada en empleos y contactos laborales.
+                    </p>
+
+                    <p>
+                        Permite buscar trabajo y conectar con empresas.
+                    </p>
+
+                    <a class="boton-link" href="https://www.linkedin.com/" target="_blank">
+                        Ir a LinkedIn
+                    </a>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://hablandodigital.com/wp-content/uploads/2020/06/linkedin-como-canal-de-comunicaci%C3%B3n.png" alt="Uso de LinkedIn">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- TikTok -->
+        <div class="ejemplo">
+
+            <h3>5. TikTok</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>TikTok</strong> es una plataforma de videos cortos muy popular.
+                    </p>
+
+                    <p>
+                        Permite crear contenido creativo con música y efectos.
+                    </p>
+
+                    <a class="boton-link" href="https://www.tiktok.com/" target="_blank">
+                        Ir a TikTok
+                    </a>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSnJScpONBqHI1ND5BR8PKS6ln5S6LDCNfkBVvIb8QXpwhB8kh9Iy4SH3GI&s=10" alt="Uso de TikTok">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Página informativa sobre plataformas sociales | 2026</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Plataformas Educativas</title>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body{
+            background-color: #f0f4f8;
+            color: #333;
+            line-height: 1.6;
+        }
+
+        header{
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+        }
+
+        main{
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section{
+            background-color: white;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            border-radius: 10px;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+        }
+
+        h2{
+            color: #2e8b57;
+            margin-bottom: 1rem;
+            border-bottom: 2px solid #ddd;
+            padding-bottom: 0.5rem;
+        }
+
+        h3{
+            color: #2e8b57;
+            margin-bottom: 1rem;
+        }
+
+        p{
+            text-align: justify;
+            margin-bottom: 1rem;
+        }
+
+        .imagenes-contenedor{
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1rem;
+        }
+
+        .imagen-item{
+            text-align: center;
+        }
+
+        .imagen-item img{
+            width: 100%;
+            height: 160px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+
+        .imagen-item p{
+            margin-top: 0.5rem;
+            font-weight: bold;
+        }
+
+        ul{
+            padding-left: 1.5rem;
+        }
+
+        li{
+            margin-bottom: 0.8rem;
+        }
+
+        .ejemplo{
+            margin-bottom: 2rem;
+            border-bottom: 1px solid #ddd;
+            padding-bottom: 1.5rem;
+        }
+
+        .ejemplo:last-child{
+            border-bottom: none;
+        }
+
+        .ejemplo-contenido{
+            display: flex;
+            flex-wrap: wrap;
+            gap: 2rem;
+            align-items: center;
+            margin-top: 1rem;
+        }
+
+        .ejemplo-texto{
+            flex: 1 1 400px;
+        }
+
+        .ejemplo-imagen{
+            flex: 1 1 300px;
+        }
+
+        .ejemplo-imagen img{
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        .info-extra{
+            background-color: #eaf7ef;
+            padding: 1rem;
+            border-radius: 8px;
+            margin-top: 1rem;
+        }
+
+        .boton-link{
+            display: inline-block;
+            margin-top: 1rem;
+            background-color: #2e8b57;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .boton-link:hover{
+            background-color: #256b45;
+        }
+
+        footer{
+            background-color: #2e8b57;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Plataformas Educativas</h1>
+    <p>Herramientas digitales para el aprendizaje y la enseñanza</p>
+</header>
+
+<main>
+
+    <!-- Definición -->
+    <section>
+
+        <h2>¿Qué son las plataformas educativas?</h2>
+
+        <p>
+            Las plataformas educativas son herramientas digitales diseñadas para facilitar el aprendizaje y la enseñanza mediante internet. Permiten a estudiantes y docentes acceder a clases, tareas, videos, materiales educativos y actividades desde cualquier lugar y en cualquier momento.
+        </p>
+
+    </section>
+
+    <!-- Características -->
+    <section>
+
+        <h2>Características principales</h2>
+
+        <ul>
+            <li><strong>Acceso en línea:</strong> Se pueden usar desde cualquier dispositivo con internet.</li>
+
+            <li><strong>Interactividad:</strong> Permiten realizar actividades, exámenes y tareas.</li>
+
+            <li><strong>Organización:</strong> Guardan materiales, documentos y calificaciones.</li>
+
+            <li><strong>Comunicación:</strong> Facilitan la interacción entre estudiantes y profesores.</li>
+
+            <li><strong>Multimedia:</strong> Integran videos, imágenes, audios y presentaciones.</li>
+
+            <li><strong>Flexibilidad:</strong> Los usuarios pueden aprender a su propio ritmo.</li>
+        </ul>
+
+    </section>
+
+    <!-- Imágenes -->
+    <section>
+
+        <h2>Imágenes sobre plataformas educativas</h2>
+
+        <div class="imagenes-contenedor">
+
+            <div class="imagen-item">
+                <img src="https://www.emprendebox.es/wp-content/uploads/2021/02/educacion-en-linea.jpg" alt="Educación en línea">
+                <p>Educación en línea</p>
+            </div>
+
+            <div class="imagen-item">
+                <img src="https://cdn.pixabay.com/photo/2015/01/08/18/24/children-593313_1280.jpg" alt="Aprendizaje digital">
+                <p>Aprendizaje digital</p>
+            </div>
+
+            <div class="imagen-item">
+                <img src="https://trend.pe/wp-content/uploads/trend-educacion-virtual-1080x628.jpg" alt="Clases virtuales">
+                <p>Clases virtuales</p>
+            </div>
+
+            <div class="imagen-item">
+                <img src="https://circlecitypedicabs.com/wp-content/uploads/2021/10/pexels-oleg-magni-2058128-scaled.jpg" alt="Uso de computadoras">
+                <p>Uso de computadoras</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Ejemplos -->
+    <section>
+
+        <h2>5 Ejemplos de plataformas educativas</h2>
+
+        <!-- Google Classroom -->
+        <div class="ejemplo">
+
+            <h3>1. Google Classroom</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>Google Classroom</strong> permite organizar clases virtuales, compartir tareas y comunicarse con estudiantes fácilmente.
+                    </p>
+
+                    <div class="info-extra">
+                        <p><strong>Costo:</strong> Gratuito.</p>
+
+                        <p><strong>¿Cómo ayuda?</strong> Facilita tareas y clases en línea.</p>
+                    </div>
+
+                    <a class="boton-link" href="https://classroom.google.com/" target="_blank">
+                        Ir a Google Classroom
+                    </a>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/5/59/Google_Classroom_Logo.png" alt="Google Classroom">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Moodle -->
+        <div class="ejemplo">
+
+            <h3>2. Moodle</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>Moodle</strong> es una plataforma para crear cursos y actividades educativas en línea.
+                    </p>
+
+                    <div class="info-extra">
+                        <p><strong>Costo:</strong> Gratuito y de código abierto.</p>
+
+                        <p><strong>¿Cómo ayuda?</strong> Permite crear cursos y evaluaciones virtuales.</p>
+                    </div>
+
+                    <a class="boton-link" href="https://moodle.org/" target="_blank">
+                        Ir a Moodle
+                    </a>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/c/c6/Moodle-logo.svg" alt="Moodle">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Khan Academy -->
+        <div class="ejemplo">
+
+            <h3>3. Khan Academy</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>Khan Academy</strong> ofrece cursos gratuitos mediante videos y ejercicios interactivos.
+                    </p>
+
+                    <div class="info-extra">
+                        <p><strong>Costo:</strong> Totalmente gratuito.</p>
+
+                        <p><strong>¿Cómo ayuda?</strong> Refuerza conocimientos escolares y universitarios.</p>
+                    </div>
+
+                    <a class="boton-link" href="https://www.khanacademy.org/" target="_blank">
+                        Ir a Khan Academy
+                    </a>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://is1-ssl.mzstatic.com/image/thumb/Purple211/v4/6f/9e/3b/6f9e3b91-14aa-4bb7-69da-658ab083e90d/AppIcon-0-0-1x_U007emarketing-0-7-0-85-220.png/1200x630wa.png" alt="Khan Academy">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Coursera -->
+        <div class="ejemplo">
+
+            <h3>4. Coursera</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>Coursera</strong> ofrece cursos y certificaciones de universidades reconocidas.
+                    </p>
+
+                    <div class="info-extra">
+                        <p><strong>Costo:</strong> Algunos cursos gratuitos.</p>
+
+                        <p><strong>¿Cómo ayuda?</strong> Permite aprender habilidades profesionales.</p>
+                    </div>
+
+                    <a class="boton-link" href="https://www.coursera.org/" target="_blank">
+                        Ir a Coursera
+                    </a>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://upload.wikimedia.org/wikipedia/commons/9/97/Coursera-Logo_600x600.svg" alt="Coursera">
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Duolingo -->
+        <div class="ejemplo">
+
+            <h3>5. Duolingo</h3>
+
+            <div class="ejemplo-contenido">
+
+                <div class="ejemplo-texto">
+
+                    <p>
+                        <strong>Duolingo</strong> ayuda a aprender idiomas mediante ejercicios y juegos interactivos.
+                    </p>
+
+                    <div class="info-extra">
+                        <p><strong>Costo:</strong> Gratuito con anuncios.</p>
+
+                        <p><strong>¿Cómo ayuda?</strong> Enseña idiomas de forma dinámica.</p>
+                    </div>
+
+                    <a class="boton-link" href="https://www.duolingo.com/" target="_blank">
+                        Ir a Duolingo
+                    </a>
+
+                </div>
+
+                <div class="ejemplo-imagen">
+                    <img src="https://www.formarse.es/wp-content/uploads/2025/09/que-es-duolingo-1-scaled.jpg" alt="Duolingo">
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>Página informativa sobre plataformas educativas | 2026</p>
+</footer>
+
+</body>
+</html>
